@@ -24,15 +24,11 @@ import "./styles.css";
  * If you don't have one of the social sites listed, leave it as an empty string.
  */
 const siteProps = {
-  name: "Alexandrie Grenier",
+  name: "Brandon Jaya",
   title: "Web Designer & Content Creator",
-  email: "alex@example.com",
-  gitHub: "microsoft",
-  instagram: "microsoft",
-  linkedIn: "satyanadella",
-  medium: "",
-  twitter: "microsoft",
-  youTube: "Code",
+  email: "brandon.ricardo.jt@gmail.com",
+  gitHub: "https://github.com/Brandon-Jaya",
+  linkedIn: "www.linkedin.com/in/brandon-jaya",  
 };
 
 const primaryColor = "#4E567E";

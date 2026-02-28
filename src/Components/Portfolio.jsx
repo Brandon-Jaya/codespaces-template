@@ -19,9 +19,9 @@ import React from "react";
  * Need an image? Check out https://unsplash.com to download a photo you
  * freely use on your site.
  */
-import image from "../images/design-desk.jpeg";
+import image from "../images/image-copy1.png";
 
-const imageAltText = "desktop with books and laptop";
+const imageAltText = "desktop with white laptop";
 
 /**
  * Project list
@@ -31,28 +31,22 @@ const imageAltText = "desktop with books and laptop";
  */
 const projectList = [
   {
-    title: "10 Things To Know About Azure Static Web Apps 🎉",
+    title: "U-Food App",
     description:
-      "Collaboration to create a beginner friendly article to help explain Azure Static Web Apps and tooling to get started.",
-    url: "https://dev.to/azure/10-things-to-know-about-azure-static-web-apps-3n4i",
+      "Full-stack development and architectural refactoring. Led the system-wide restructuring of user types and backend data integrity, reducing technical debt and improving scalability.",
+    url: "https://github.com/BryanGuano02/proyecto-m.a.git",
   },
   {
-    title: "Web Development for Beginners",
+    title: "Chaucherita (Gestión Financiera) 💰",
     description:
-      "Contributed sketch note imagery to accompany each lesson. These help provide visual representation of what is being taught.",
-    url: "https://github.com/microsoft/web-dev-for-beginners",
+      "Frontend specialist for a financial management app. Transformed complex requirements into functional UX/UI using React/Next.js and provided architectural solutions for backend bottlenecks.",
+    url: "https://github.com/BryanGuano02/App_Finanzas.git",
   },
   {
-    title: "My Resume Site",
+    title: "BI System: Accident Analysis 📊",
     description:
-      "Created from Microsoft's resume workshop and deployed to GitHub pages. Includes my experience and design abilities.",
-    url: "https://github.com/microsoft/workshop-library/tree/main/full/build-resume-website",
-  },
-  {
-    title: "GitHub Codespaces and github.dev",
-    description:
-      "Video interview to explain when to use GitHub.dev versus GitHub Codespaces, and how best to use each tool.",
-    url: "https://www.youtube.com/watch?v=c3hHhRME_XI",
+      "End-to-end Data Architecture and ETL. Developed Python scripts for large-scale data normalization and created interactive Power BI dashboards for strategic predictive insights.",
+    url: "https://github.com/Brandon-Jaya/Proyecto_BI.git",
   },
 ];
 
